@@ -173,6 +173,11 @@ export const site = {
         href: "https://koulis80.gr",
         icon: "/images/koulis1980.webp",
       },
+      {
+        title: "Removals Company Website",
+        href: "https://metakomizete.gr",
+        icon: "/images/leader-removals.webp",
+      },
     ],
   },
   certifications: {
