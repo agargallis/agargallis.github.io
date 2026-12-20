@@ -79,11 +79,6 @@ export const site = {
         icon: "https://i.imgur.com/Fjx4DWi.png",
       },
       {
-        title: "Local Restaurant Website",
-        href: "https://aspro-provato.gr/",
-        icon: "/images/1.png",
-      },
-      {
         title: "Seaside Restaurant Website",
         href: "https://eprepe-salamina.gr",
         icon: "/images/coop2.png",
