@@ -175,6 +175,11 @@ export const site = {
         href: "https://www.instagram.com/kalamaki_lab/",
         logo: "/images/IMG_4214.png",
       },
+      {
+        name: "SS Moto",
+        href: "https://www.instagram.com/ssmoto.gr/",
+        logo: "https://i.imgur.com/cBg6pe0.png",
+      },
     ],
   },
   certifications: {
