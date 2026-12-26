@@ -326,9 +326,9 @@ export const site = {
     logos: [
       {
         href: "https://www.hau.gr/en-us/exams/language-certifications/michigan-language-assessment/ecpe",
-        src: "/images/16.jpg",
+        src: "/images/michigan.png",
       },
-      { href: "https://www.minedu.gov.gr/", src: "/images/17.png" },
+      { href: "https://www.minedu.gov.gr/", src: "/images/greek-emblem.png" },
     ],
     items: [
       { name: "GREEK", level: "NATIVE SUFFICIENCY" },
