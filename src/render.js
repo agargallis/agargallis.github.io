@@ -219,6 +219,25 @@ const renderProjects = (projects) =>
     )
     .join("");
 
+const renderContributionsNote = (contributions) => `
+  <p class="contributions-note reveal">
+    <span class="contributions-label">${contributions.title}:</span>
+    ${contributions.intro}
+    <span class="contributions-list">
+      ${contributions.items
+        .map(
+          (item) => `
+        <a class="contribution-chip" href="${item.href}" ${externalAttrs}>
+          <img src="${item.logo}" alt="" loading="lazy" />
+          ${item.name}
+        </a>
+      `
+        )
+        .join("")}
+    </span>
+  </p>
+`;
+
 const renderCertificationIcons = (icons) =>
   icons
     .map(
@@ -393,39 +412,7 @@ export const renderProjectsSection = () => `
           ›
         </button>
       </div>
-    </div>
-  </section>
-`;
-
-export const renderContributionsSection = () => `
-  <section class="section section-alt contributions" id="contributions">
-    <div class="container">
-      <div class="section-head contributions-head reveal">
-        <h2>${site.contributions.title}</h2>
-        <p>${site.contributions.intro}</p>
-      </div>
-      <div class="contribution-grid">
-        ${site.contributions.items
-          .map(
-            (item) => `
-          <a class="card contribution-card reveal" href="${item.href}" ${externalAttrs}>
-            <div class="contribution-logo">
-              <img src="${item.logo}" alt="${item.name} logo" loading="lazy" />
-            </div>
-            <div class="contribution-body">
-              <h3>${item.name}</h3>
-              <p class="contribution-role">${item.role}</p>
-              <p class="contribution-handle">${item.handle}</p>
-            </div>
-            <span class="contribution-status">
-              <span class="contribution-dot" aria-hidden="true"></span>
-              ${site.contributions.status}
-            </span>
-          </a>
-        `
-          )
-          .join("")}
-      </div>
+      ${renderContributionsNote(site.contributions)}
     </div>
   </section>
 `;

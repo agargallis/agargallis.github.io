@@ -158,31 +158,24 @@ export const site = {
   contributions: {
     title: "Past Contributions",
     intro:
-      "Social media pages I built from the ground up and later handed over, now carried on by their own teams.",
+      "social media pages I built from the ground up, now carried on by their own teams.",
     items: [
       {
         name: "AEK Peristeriou BC",
-        role: "Social Media Building & Maintenance",
-        handle: "@aekperisterioubc",
         href: "https://www.instagram.com/aekperisterioubc/",
         logo: "/images/8.png",
       },
       {
         name: "Metaxu Mas",
-        role: "Social Media Building & Maintenance",
-        handle: "@metaxu.mas",
         href: "https://www.instagram.com/metaxu.mas/",
         logo: "/images/99.png",
       },
       {
         name: "Kalamaki Lab",
-        role: "Social Media Building & Maintenance",
-        handle: "@kalamaki_lab",
         href: "https://www.instagram.com/kalamaki_lab/",
         logo: "/images/IMG_4214.png",
       },
     ],
-    status: "Continued by their team",
   },
   certifications: {
     title: "Certifications & Services",

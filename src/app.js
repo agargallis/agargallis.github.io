@@ -8,7 +8,6 @@ import {
   renderFormSection,
   renderProjectsSection,
   renderCertificationsSection,
-  renderContributionsSection,
   renderLanguagesSection,
   renderEducationSection,
   renderLegalPage,
@@ -45,7 +44,6 @@ const routeConfig = {
       ${renderLanguagesSection()}
       ${renderCertificationsSection()}
       ${renderProjectsSection()}
-      ${renderContributionsSection()}
     `,
     canonical: "/resume/",
   },
