@@ -351,7 +351,7 @@ export const site = {
         },
       },
       {
-        title: "Soldier (Mandatory Military Service)",
+        title: "Technical Corps Soldier (Mandatory Military Service)",
         period: "NOV 2026 - JUL 2027",
         description: "Hellenic Army",
         image: {
