@@ -691,12 +691,37 @@ export const renderBackToTopButton = () => `
   </button>
 `;
 
-// Theme follows the time of day: dark from 20:00 to 07:00, light otherwise.
+// Theme follows the sun: light between today's sunrise and sunset in Athens, dark otherwise.
+// Computed in absolute time, so daylight saving and the visitor's time zone never matter.
+// ?time=day or ?time=night forces one look.
 let themeTimer = null;
 
+const isAthensDaytime = (now) => {
+  const LAT = 37.98;
+  const LON = 23.73;
+  const rad = Math.PI / 180;
+  const jd = now / 86400000 + 2440587.5;
+  const n = Math.round(jd - 2451545 + LON / 360);
+  const js = n - LON / 360;
+  const m = (357.5291 + 0.98560028 * js) % 360;
+  const c = 1.9148 * Math.sin(m * rad) + 0.02 * Math.sin(2 * m * rad) + 0.0003 * Math.sin(3 * m * rad);
+  const l = (m + c + 180 + 102.9372) % 360;
+  const transit = 2451545 + js + 0.0053 * Math.sin(m * rad) - 0.0069 * Math.sin(2 * l * rad);
+  const dec = Math.asin(Math.sin(l * rad) * Math.sin(23.4397 * rad));
+  const w =
+    Math.acos(
+      (Math.sin(-0.833 * rad) - Math.sin(LAT * rad) * Math.sin(dec)) /
+        (Math.cos(LAT * rad) * Math.cos(dec))
+    ) / rad;
+  const toMs = (j) => (j - 2440587.5) * 86400000;
+  return now >= toMs(transit - w / 360) && now < toMs(transit + w / 360);
+};
+
 const themeForNow = () => {
-  const hour = new Date().getHours();
-  return hour >= 20 || hour < 7 ? "dark" : "light";
+  const forced = new URLSearchParams(window.location.search).get("time");
+  if (forced === "day") return "light";
+  if (forced === "night") return "dark";
+  return isAthensDaytime(Date.now()) ? "light" : "dark";
 };
 
 const applyTheme = (theme) => {
