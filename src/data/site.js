@@ -197,7 +197,7 @@ export const site = {
         cta: { label: "ThinkBiz", href: "https://thinkbiz.gr/" },
         icons: [
           { href: "https://www.facebook.com/thinkbizgr/", src: "/images/ThinkBIz-Academy-Logo-transparent.webp" },
-          { href: "https://hackathon-ibm-1.onrender.com/", src: "/earthriskai.jpg" },
+          { href: "https://hackathon-ibm-1.onrender.com/", src: "/images/earthriskai.png" },
           { href: "https://www.linkedin.com/company/thinkbiz-hellas?originalSubdomain=gr", src: "/images/aaa (2).png" },
         ],
       },
