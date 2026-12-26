@@ -76,7 +76,7 @@ export const site = {
         title: "Google Business",
         href:
           "https://share.google/p0X7VdFljFv81vGCa",
-        icon: "https://i.imgur.com/Fjx4DWi.png",
+        icon: "/images/1.png",
       },
       {
         title: "Seaside Restaurant Website",
@@ -84,7 +84,7 @@ export const site = {
         icon: "/images/coop2.png",
       },
       {
-        title: "Startup Website",
+        title: "Digital Transformation & Automations Website",
         href: "https://ubd.gr",
         icon: "/images/photo_profile3.png",
       },
@@ -334,7 +334,17 @@ export const site = {
         description: "Basketaki The League",
       },*/
       {
-        title: "Leveraging AI Projects Coordinator",
+        title: "Soldier (Mandatory Military Service)",
+        period: "NOV 2026 - JUL 2027",
+        description: "Hellenic Army",
+        image: {
+          src: "/images/hellenic-army.png",
+          alt: "Hellenic Army",
+          href: "https://www.army.gr/",
+        },
+      },
+      {
+        title: "Digital Transformation & Automations Lead",
         period: "OCT 2025 - TILL NOW",
         description: "UBD | Upgrading Business Digitally",
         image: {
