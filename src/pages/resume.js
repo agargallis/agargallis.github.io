@@ -10,6 +10,7 @@ import {
   renderBackToTopButton,
   initNavigationTitleHints,
   initAnimations,
+  initThemeToggle,
 } from "../render";
 
 const app = document.querySelector("#app");
@@ -28,4 +29,5 @@ app.innerHTML = `
 `;
 
 initNavigationTitleHints();
+initThemeToggle();
 initAnimations();

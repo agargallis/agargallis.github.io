@@ -3,6 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="google" content="notranslate" />
+    <script>
+      (() => {
+        let theme = null;
+        try {
+          theme = localStorage.getItem("theme");
+        } catch {}
+        if (theme !== "dark" && theme !== "light") {
+          const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+          const hour = new Date().getHours();
+          theme = prefersDark || hour >= 20 || hour < 7 ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"

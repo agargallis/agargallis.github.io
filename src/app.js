@@ -15,6 +15,7 @@ import {
   renderBackToTopButton,
   initIntroLoader,
   initAnimations,
+  initThemeToggle,
 } from "./render";
 import { site } from "./data/site";
 
@@ -93,6 +94,7 @@ const renderRoute = (pathname, options = {}) => {
   `;
 
   window.scrollTo(0, 0);
+  initThemeToggle();
   initAnimations();
 };
 

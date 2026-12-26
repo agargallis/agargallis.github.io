@@ -7,6 +7,7 @@ import {
   renderFooter,
   renderBackToTopButton,
   initAnimations,
+  initThemeToggle,
 } from "../render";
 
 const getLegalPage = (pageKey) =>
@@ -97,5 +98,6 @@ export const mountLegalPage = (pageKey) => {
 
   applyLegalMeta(pageKey);
   bindLegalTabSwitch();
+  initThemeToggle();
   initAnimations();
 };
