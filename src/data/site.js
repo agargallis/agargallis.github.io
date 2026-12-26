@@ -206,13 +206,13 @@ export const site = {
         ],
       },
       {
-        title: "Startup Founder",
-        subtitle: "Idea: \"UBD\"",
+        title: "Digital Transformation & Automations",
+        subtitle: "Building alongside my studies: \"UBD\"",
         description: [
-          "Site Development",
-          "Total Social Media Management & Safety",
-          "NFC Cards Selling",
-          "Business Data Management & more",
+          "Website Development",
+          "Social Media Building & Maintenance",
+          "Process Automation & AI Tools",
+          "NFC Cards & Business Data Management",
         ],
         cta: { label: "UBD", href: "https://ubd.gr/" },
         icons: [
