@@ -99,7 +99,7 @@ export const site = {
         icon: "/images/4.webp",
       },
       {
-        title: "Instagram Page",
+        title: "Social Media Building & Maintenance",
         href: "https://www.instagram.com/liotrivi_peristeri/",
         icon: "https://i.imgur.com/Xi8YtM6.png",
       },
@@ -114,19 +114,9 @@ export const site = {
         icon: "/images/transparent-Photoroom1.png",
       },
       {
-        title: "Instagram Page",
-        href: "https://www.instagram.com/kalamaki_lab/",
-        icon: "/images/IMG_4214.png",
-      },
-      {
         title: "Teammate Personal Portfolio",
         href: "https://aggeloszax.github.io",
         icon: "/images/AZ.png",
-      },
-      {
-        title: "Instagram Page",
-        href: "https://www.instagram.com/metaxu.mas/",
-        icon: "/images/99.png",
       },
       {
         title: "Logo Designing",
@@ -147,16 +137,6 @@ export const site = {
         title: "Basketball Team Website",
         href: "https://noobs.gr",
         icon: "https://i.imgur.com/ijzC1CF.png",
-      },
-      {
-        title: "Instagram Page",
-        href: "https://www.instagram.com/ssmoto.gr/",
-        icon: "https://i.imgur.com/cBg6pe0.png",
-      },
-      {
-        title: "Social Media Building & Maintenance",
-        href: "https://www.instagram.com/aekperisterioubc/",
-        icon: "https://i.imgur.com/hMB8R7q.png",
       },
       {
         title: "Maths Platform",
@@ -334,16 +314,6 @@ export const site = {
         description: "Basketaki The League",
       },*/
       {
-        title: "Soldier (Mandatory Military Service)",
-        period: "NOV 2026 - JUL 2027",
-        description: "Hellenic Army",
-        image: {
-          src: "/images/hellenic-army.png",
-          alt: "Hellenic Army",
-          href: "https://www.army.gr/",
-        },
-      },
-      {
         title: "Digital Transformation & Automations Lead",
         period: "OCT 2025 - TILL NOW",
         description: "UBD | Upgrading Business Digitally",
@@ -351,6 +321,16 @@ export const site = {
           src: "/images/photo_profile3.png",
           alt: "UBD",
           href: "https://ubd.gr/",
+        },
+      },
+      {
+        title: "Soldier (Mandatory Military Service)",
+        period: "NOV 2026 - JUL 2027",
+        description: "Hellenic Army",
+        image: {
+          src: "/images/hellenic-army.png",
+          alt: "Hellenic Army",
+          href: "https://www.army.gr/",
         },
       },
       {
