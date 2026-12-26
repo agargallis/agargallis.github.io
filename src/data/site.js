@@ -182,6 +182,14 @@ export const site = {
       },
     ],
   },
+  pastClients: {
+    title: "Past Collaborations",
+    intro: "businesses I built websites and online presence for in the past.",
+    items: [
+      { name: "Aspro Provato", logo: "/images/1.png" },
+      { name: "Molte Vita", logo: "/images/Photoroom_20251013_005717.png" },
+    ],
+  },
   certifications: {
     title: "Certifications & Services",
     items: [

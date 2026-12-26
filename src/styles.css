@@ -2132,6 +2132,19 @@ a {
   background: var(--card);
 }
 
+.contribution-chip--static {
+  cursor: default;
+}
+
+.contribution-chip--static:hover {
+  border-color: var(--border);
+  background: rgba(var(--surface-rgb), 0.6);
+}
+
+.contributions-note + .contributions-note {
+  margin-top: 18px;
+}
+
 .contribution-chip img {
   width: 24px;
   height: 24px;
