@@ -5,16 +5,8 @@
     <meta name="google" content="notranslate" />
     <script>
       (() => {
-        let theme = null;
-        try {
-          theme = localStorage.getItem("theme");
-        } catch {}
-        if (theme !== "dark" && theme !== "light") {
-          const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-          const hour = new Date().getHours();
-          theme = prefersDark || hour >= 20 || hour < 7 ? "dark" : "light";
-        }
-        document.documentElement.dataset.theme = theme;
+        const hour = new Date().getHours();
+        document.documentElement.dataset.theme = hour >= 20 || hour < 7 ? "dark" : "light";
       })();
     </script>
     <script>

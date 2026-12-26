@@ -344,15 +344,6 @@ export const renderHeader = () => `
       </nav>
       <div class="header-socials">
         ${renderSocials(site.header.socials)}
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">
-          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8" />
-            <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-          </svg>
-        </button>
       </div>
     </div>
   </header>
@@ -700,56 +691,26 @@ export const renderBackToTopButton = () => `
   </button>
 `;
 
-const THEME_KEY = "theme";
-let themeMediaBound = false;
+// Theme follows the time of day: dark from 20:00 to 07:00, light otherwise.
+let themeTimer = null;
 
-const autoTheme = () => {
-  const prefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
+const themeForNow = () => {
   const hour = new Date().getHours();
-  return prefersDark || hour >= 20 || hour < 7 ? "dark" : "light";
-};
-
-const readStoredTheme = () => {
-  try {
-    const value = localStorage.getItem(THEME_KEY);
-    return value === "dark" || value === "light" ? value : null;
-  } catch {
-    return null;
-  }
+  return hour >= 20 || hour < 7 ? "dark" : "light";
 };
 
 const applyTheme = (theme) => {
-  document.documentElement.dataset.theme = theme;
+  if (document.documentElement.dataset.theme !== theme) {
+    document.documentElement.dataset.theme = theme;
+  }
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute("content", theme === "dark" ? "#0b131d" : "#0ea5a4");
-  document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
-    button.setAttribute(
-      "aria-label",
-      theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
-    );
-  });
 };
 
 export const initThemeToggle = () => {
-  applyTheme(readStoredTheme() ?? autoTheme());
-
-  document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-      try {
-        localStorage.setItem(THEME_KEY, next);
-      } catch {
-        /* storage unavailable: still switch for this visit */
-      }
-      applyTheme(next);
-    });
-  });
-
-  if (!themeMediaBound) {
-    themeMediaBound = true;
-    window.matchMedia?.("(prefers-color-scheme: dark)").addEventListener?.("change", () => {
-      if (!readStoredTheme()) applyTheme(autoTheme());
-    });
+  applyTheme(themeForNow());
+  if (!themeTimer) {
+    themeTimer = window.setInterval(() => applyTheme(themeForNow()), 60 * 1000);
   }
 };
 
