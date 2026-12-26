@@ -51,7 +51,7 @@ export const site = {
         href: "https://www.di.uoa.gr",
       },
       {
-        text: "Total Manager of Upgrading Business Digitally",
+        text: "Scaling Upgrading Business Digitally",
         href: "https://ubd.gr",
       },
     ],
@@ -63,7 +63,7 @@ export const site = {
   about: {
     title: "Few things about me",
     intro:
-      "I was born in October of 2006 in Athens. I successfully completed my high school education at the 9th General Lyceum of Peristeri in June of 2024, and I am currently pursuing my studies in the Department of Informatics and Telecommunications at the National and Kapodistrian University of Athens. I am the total manager of UBD, a startup focused on providing comprehensive digital solutions for businesses.",
+      "I was born in October of 2006 in Athens. I successfully completed my high school education at the 9th General Lyceum of Peristeri in June of 2024, and I am currently pursuing my studies in the Department of Informatics and Telecommunications at the National and Kapodistrian University of Athens. Alongside my studies, I'm building and scaling UBD, helping local businesses grow online through websites, social media and smart digital tools.",
     highlights: [
       "Focus: Web Solutions & Digital Growth",
       "Driven by: Innovation, Speed, Quality",
