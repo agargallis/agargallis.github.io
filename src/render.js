@@ -397,6 +397,39 @@ export const renderProjectsSection = () => `
   </section>
 `;
 
+export const renderContributionsSection = () => `
+  <section class="section section-alt contributions" id="contributions">
+    <div class="container">
+      <div class="section-head contributions-head reveal">
+        <h2>${site.contributions.title}</h2>
+        <p>${site.contributions.intro}</p>
+      </div>
+      <div class="contribution-grid">
+        ${site.contributions.items
+          .map(
+            (item) => `
+          <a class="card contribution-card reveal" href="${item.href}" ${externalAttrs}>
+            <div class="contribution-logo">
+              <img src="${item.logo}" alt="${item.name} logo" loading="lazy" />
+            </div>
+            <div class="contribution-body">
+              <h3>${item.name}</h3>
+              <p class="contribution-role">${item.role}</p>
+              <p class="contribution-handle">${item.handle}</p>
+            </div>
+            <span class="contribution-status">
+              <span class="contribution-dot" aria-hidden="true"></span>
+              ${site.contributions.status}
+            </span>
+          </a>
+        `
+          )
+          .join("")}
+      </div>
+    </div>
+  </section>
+`;
+
 export const renderCertificationsSection = () => `
   <section class="section section-alt" id="certifications">
     <div class="container">

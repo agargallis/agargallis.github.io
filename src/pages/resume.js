@@ -4,6 +4,7 @@ import {
   renderHeader,
   renderProjectsSection,
   renderCertificationsSection,
+  renderContributionsSection,
   renderLanguagesSection,
   renderEducationSection,
   renderFooter,
@@ -22,6 +23,7 @@ app.innerHTML = `
     ${renderLanguagesSection()}
     ${renderCertificationsSection()}
     ${renderProjectsSection()}
+    ${renderContributionsSection()}
   </main>
   ${renderFooter()}
   ${renderBackToTopButton()}
