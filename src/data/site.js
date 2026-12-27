@@ -156,10 +156,19 @@ export const site = {
     ],
   },
   contributions: {
-    title: "Past Contributions",
-    intro:
-      "social media pages I built from the ground up, now carried on by their own teams.",
+    title: "Past Projects",
+    intro: "earlier websites and social media pages I built, now carried on by their own teams.",
     items: [
+      {
+        name: "Aspro Provato",
+        href: "https://aspro-provato.vercel.app/",
+        logo: "/images/1.png",
+      },
+      {
+        name: "Molte Vita",
+        href: "https://moltevita.vercel.app/",
+        logo: "/images/Photoroom_20251013_005717.png",
+      },
       {
         name: "AEK Peristeriou BC",
         href: "https://www.instagram.com/aekperisterioubc/",
@@ -180,14 +189,6 @@ export const site = {
         href: "https://www.instagram.com/ssmoto.gr/",
         logo: "https://i.imgur.com/cBg6pe0.png",
       },
-    ],
-  },
-  pastClients: {
-    title: "Past Collaborations",
-    intro: "businesses I built websites and online presence for in the past.",
-    items: [
-      { name: "Aspro Provato", logo: "/images/1.png" },
-      { name: "Molte Vita", logo: "/images/Photoroom_20251013_005717.png" },
     ],
   },
   certifications: {

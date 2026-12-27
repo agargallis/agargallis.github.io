@@ -227,17 +227,9 @@ const renderContributionsNote = (contributions) => `
       ${contributions.items
         .map(
           (item) => `
-        ${
-          item.href
-            ? `<a class="contribution-chip" href="${item.href}" ${externalAttrs}>
-          <img src="${item.logo}" alt="" loading="lazy" />
-          ${item.name}
-        </a>`
-            : `<span class="contribution-chip contribution-chip--static">
-          <img src="${item.logo}" alt="" loading="lazy" />
-          ${item.name}
-        </span>`
-        }
+        <a class="contribution-logo" href="${item.href}" ${externalAttrs} aria-label="${item.name}" title="${item.name}">
+          <img src="${item.logo}" alt="${item.name}" loading="lazy" />
+        </a>
       `
         )
         .join("")}
@@ -420,7 +412,6 @@ export const renderProjectsSection = () => `
         </button>
       </div>
       ${renderContributionsNote(site.contributions)}
-      ${renderContributionsNote(site.pastClients)}
     </div>
   </section>
 `;
